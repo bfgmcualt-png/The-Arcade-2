@@ -1,16 +1,16 @@
 // Define both URLs
 var adUrls = [
-  'https://burritoedition.com/hubs/best-unblocked-games/',
-  'https://burritoedition.com/hubs/html-games-unblocked/',
-  'https://burritoedition.com/hubs/free-online-games/',
-  'https://burritoedition.com/hubs/kbh-games/',
-  'https://burritoedition.com/hubs/browser-flash-games/',
-  'https://burritoedition.com/hubs/unblocked-games/'
+  'https://yangnoodles.com/hubs/best-unblocked-games/',
+  'https://yangnoodles.com/hubs/html-games-unblocked/',
+  'https://yangnoodles.com/hubs/free-online-games/',
+  'https://yangnoodles.com/hubs/kbh-games/',
+  'https://yangnoodles.com/hubs/browser-flash-games/',
+  'https://yangnoodles.com/hubs/unblocked-games/'
 ];
 
 // Randomly pick one
 EJS_AdUrl = adUrls[Math.floor(Math.random() * adUrls.length)];
-EJS_AdUrl2 = "https://burritoedition.com/ad/"
+EJS_AdUrl2 = "https://yangnoodles.com/ad/"
 
 var VERSION = '0.4.26';
 fetch('https://raw.githack.com/ethanaobrien/emulatorjs/main/data/version.json').then(response => {

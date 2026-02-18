@@ -1,0 +1,14 @@
+{
+  "name": "the-arcade-2",
+  "private": true,
+  "version": "2.0.0",
+  "description": "Ground-up static server runtime for The Arcade 2",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "start:dev": "PORT=10000 node server.js"
+  },
+  "engines": {
+    "node": "22.22.0"
+  }
+}
